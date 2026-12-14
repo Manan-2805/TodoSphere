@@ -80,3 +80,7 @@
 - Configured Dependabot for security updates and made release tooling independent of the old repository slug. Updated the local scan defaults to match the TodoSphere Compose project.
 - Fixed an intermittent rollout fixture failure by having its fake kubectl consumer read stdin as the real command does. Added diagnostics when a simulated route or journal differs from expectations.
 - Replaced the temporary audit and planning artifacts with setup, architecture, and operations guides for the project and both applications.
+
+## 2026-12-14 · Release qualification
+
+Updated the cross-spawn entry in the frontend lockfile alongside PR #58’s minimatch patch. Recorded dependency evidence and grouped the existing task walkthrough, architecture, release and verification instructions in the root README. Release gates and branch roles are unchanged.
