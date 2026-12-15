@@ -30,3 +30,7 @@ Routine Dependabot PR review:
 | #46 | Routine pinned-action upgrades. The current pins passed the hosted verification. |
 | #47, #48, #52, #53 | Broad runtime and tooling version groups. Keep the current locked sets and take targeted security fixes through the security-only workflow. |
 | #49, #50, #51 | Standalone major changes to ESLint, Node types, and the React Vite plugin. Keep the validated ESLint, Node 24, and Vite 7 configuration. |
+
+## 2026-12-14 · Frontend audit remediation
+
+PR #58 updates the two locked minimatch 11.0.9 paths to 11.0.10. Updated the shared development dependency cross-spawn from 7.0.6 to 7.1.2 to address the Windows subprocess advisories reported by the same PR check. Its declared child dependencies and supported Node range remain compatible. [Published package](https://www.npmjs.com/package/cross-spawn/v/7.1.2)
